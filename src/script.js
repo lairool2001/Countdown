@@ -7,7 +7,7 @@ function updateCountdown() {
     const now = new Date();
 
     const diffTime = targt - now;
-    const diffDays = (diffTime / (1000 * 60 * 60 * 24).toFixed(2));
+    const diffDays = (diffTime / (1000 * 60 * 60 * 24)).toFixed(2);
 
     const countdownElement = document.getElementById('countdown');
     if (displayInWeeks) {
