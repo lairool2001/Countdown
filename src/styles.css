@@ -16,7 +16,7 @@ body {
     border-radius: 15px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
     max-width: 90%;
-    width: 500px;
+    width: 700px;
 }
 
 h1 {
@@ -25,12 +25,9 @@ h1 {
     color: #5a3e36;
 }
 
-#countdown {
-    font-size: 4rem;
-    font-weight: bold;
-    margin: 2rem 0;
-    color: #c44569;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+#odometer {
+    font-size: 5rem;
+    margin: 50px;
 }
 
 button {

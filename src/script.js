@@ -1,29 +1,41 @@
-// 設定結婚紀念日 (月份是 0-based, 所以 5 代表 6 月)
-const targt = new Date(2026,7,27)
+// 設定結婚紀念日 (月份是 0-based, 所以 7 代表 8 月)
+const target = new Date(2026, 7, 27);
 
 let displayInWeeks = false;
 
+let time = 0;
+let od = new Odometer({
+    el: odometer,
+    value: time,
+    format: "(ddd).ddddd",
+    theme: 'car',
+    duration: 10000,
+    minIntegerLen : 6
+});
+
 function updateCountdown() {
     const now = new Date();
-
-    const diffTime = targt - now;
-    const diffDays = (diffTime / (1000 * 60 * 60 * 24)).toFixed(2);
-
-    const countdownElement = document.getElementById('countdown');
+    const diffTime = target - now;
+    let value, text;
+    let zero = 1.0;
     if (displayInWeeks) {
-        const weeks = Math.floor(diffDays / 7);
-        const days = diffDays % 7;
-        countdownElement.textContent = `${weeks} 週 ${days} 天`;
+        const diffWeeks = diffTime / (1000 * 60 * 60 * 24 * 7);
+        value = Math.floor(diffWeeks * zero) / zero;
+        text = `距離自由念日還有 ${value} 週`;
     } else {
-        countdownElement.textContent = `${diffDays} 天`;
+        const diffDays = diffTime / (1000 * 60 * 60 * 24);
+        value = (diffDays * zero) / zero;
+        text = `距離自由紀念日還有 ${value} 天`;
     }
+    time = (value * zero)
+    od.update(time);
 }
 
 document.getElementById('cycleButton').addEventListener('click', () => {
     displayInWeeks = !displayInWeeks;
-    updateCountdown(); // 立即更新顯示
+    updateCountdown();
 });
 
-// 每秒更新一次倒數計時
+// 每 3 秒重新整理一次倒數計時
 updateCountdown();
-setInterval(updateCountdown, 1000);
+setInterval(updateCountdown, 3000);

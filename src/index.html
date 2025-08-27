@@ -1,20 +1,23 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>結婚紀念日倒數計時</title>
+    <title>自由紀念日倒數計時</title>
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
     <div class="container">
-        <h1>距離下一個結婚紀念日</h1>
-        <div id="countdown"></div>
+        <h1>距離下一個自由紀念日</h1>
+        <div id="odometer" class="odometer">0</div>
         <button id="cycleButton">切換顯示 (天/週)</button>
     </div>
-    <!-- 引入 Odometer.js -->                                                             
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/odometer.js/0.4.8/odometer.min.js"></script>        
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/odometer.js/0.4.8/themes/odometer-theme-default.css" />   
+    <!-- 引入 Odometer.js -->
+    <link rel="stylesheet" href="http://github.hubspot.com/odometer/themes/odometer-theme-car.css" />
+    <script src="http://github.hubspot.com/odometer/odometer.js"></script>
     <script src="script.js"></script>
 </body>
+
 </html>
