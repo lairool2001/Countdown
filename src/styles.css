@@ -28,6 +28,7 @@ h1 {
 #odometer {
     font-size: 5rem;
     margin: 50px;
+    display: block;
 }
 
 button {

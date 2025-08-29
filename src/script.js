@@ -9,8 +9,7 @@ let od = new Odometer({
     value: time,
     format: "(ddd).ddddd",
     theme: 'car',
-    duration: 10000,
-    minIntegerLen : 6
+    duration: 10000
 });
 
 function updateCountdown() {
@@ -27,7 +26,8 @@ function updateCountdown() {
         value = (diffDays * zero) / zero;
         text = `距離自由紀念日還有 ${value} 天`;
     }
-    time = (value * zero)
+    time = (value * zero).toFixed(5)
+    //console.log(time)
     od.update(time);
 }
 
