@@ -1,4 +1,3 @@
-// 設定結婚紀念日 (月份是 0-based, 所以 7 代表 8 月)
 const target = new Date(2026, 7, 27);
 
 let displayInWeeks = false;
